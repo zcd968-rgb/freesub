@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+- name: 🇺🇦 UA 01 - xiaohe
   type: vless
-  server: 185.178.208.167
+  server: 91.196.163.185
   port: 443
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: bioton-trade.ru
+  servername: uk1.connectsuite.org
   network: ws
   ws-opts:
-    path: /session-ws
+    path: /cdn-cgi/ws
     headers:
-      Host: fade.api.14887277.xyz
+      Host: uk1.connectsuite.org
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇺🇦 UA 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇺🇦 UA 01 - xiaohe
 rules:
 - MATCH,PROXIES
