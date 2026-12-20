@@ -6,21 +6,20 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 172.66.44.42
-  port: 443
-  uuid: d394eddd-cbc3-4576-8f75-b40bde92d08e
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: guduz-tmvr.fggf2026.workers.dev
   network: ws
   ws-opts:
-    path: /stream/DEVCOP/b40bde92d08e/loc-0?ed=2048
+    path: /
     headers:
-      Host: guduz-tmvr.fggf2026.workers.dev
+      Host: free.nadun.store
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: rangers-lawyer-intend-journalist.trycloudflare.com
+  server: 104.16.231.132
   port: 443
   uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
   udp: true
